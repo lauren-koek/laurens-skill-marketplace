@@ -1,0 +1,16 @@
+{
+  "name": "laurens-skill-marketplace",
+  "owner": { "name": "Lauren Koek" },
+  "metadata": {
+    "description": "Lauren's personal Claude Code skills",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "my-writing-style",
+      "source": "./plugins/my-writing-style",
+      "description": "Draft or rewrite anything in Lauren's own voice, adapting formality to context.",
+      "version": "1.0.0"
+    }
+  ]
+}
